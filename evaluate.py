@@ -2,8 +2,6 @@ import csv
 import sys
 import ollama
 from rag import ask
-
-# usage: python evaluate.py results_after.csv
 output_file = sys.argv[1] if len(sys.argv) > 1 else "results_before.csv"
 
 with open("questions.csv", encoding="utf-8-sig") as f:
