@@ -1,0 +1,26 @@
+type,question,expected
+easy,What is the total number of credits in the B.Tech AI and Data Science programme?,163
+easy,How many credits is 1 hour of lecture per week worth?,1
+easy,How many credits is 1 hour of practical per week worth?,0.5
+easy,How many credits do Basic Science courses carry?,23
+easy,How many credits do Engineering Science courses carry?,22
+easy,How many credits do Professional Elective courses carry?,18
+easy,How many credits do Open Elective courses carry?,15
+easy,What is the course code of Physics-I?,BS101
+easy,In which semester is Indian Constitution taught?,V
+easy,How many credits do audit courses carry?,0
+hard,How many more credits do Program Core courses carry than Professional Electives in the category breakup table?,36
+hard,What is the combined credit total of Basic Science and Engineering Science courses?,45
+hard,How many credits do the three Mathematics courses carry in total?,12
+hard,In which semesters are Physics-I and Chemistry-I taught?,"Physics-I in I, Chemistry-I in II"
+hard,A lab has 4 practical hours per week and nothing else. How many credits is it?,2
+hard,"Which audit course is taught in semester IV, and what is its code?","Environmental Science, AU202"
+hard,Which basic science course is taught in semester III?,Mathematics-III (BS201)
+hard,What is the combined credit total of Humanities and Open Elective courses?,30
+hard,What is the L-T-P structure and credit value of Physics-I?,"3-1-3, 5.5 credits"
+hard,How many Basic Science and Engineering Science courses are there altogether?,11
+missing,What is the annual tuition fee for this programme?,Not in the document
+missing,What is the hostel fee?,Not in the document
+missing,What JEE rank is needed for admission?,Not in the document
+missing,What is the average placement salary of graduates?,Not in the document
+missing,Who is the Vice Chancellor of GGSIPU?,Not in the document
