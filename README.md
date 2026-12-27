@@ -93,5 +93,6 @@ Most of my answerable questions come from a few pages, so I don't know how well 
 
 `app.py` screen, `rag.py` hybrid version, `rag_before.py` vector version, `evaluate.py` test run, `questions.csv`, `results_before.csv`, `results_after.csv`, `university_scores.xlsx`.
 ## Dashboard
+<img width="1865" height="1020" alt="Screenshot 2026-12-27 172805" src="https://github.com/user-attachments/assets/e917edce-3be4-4447-a8fc-c481c9e9f0c8" />
 
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/22a88625-61bf-4d74-ac5f-d62b1e60ffd5" />
+
