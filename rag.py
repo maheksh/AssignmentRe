@@ -20,12 +20,9 @@ def build_index():
                 metadatas=[{"page": page_no}],
             )
 
-
-# only needed the first time
 if collection.count() == 0:
     build_index()
 
-# keyword index over the same chunks
 chunks = collection.get()
 bm25 = BM25Okapi([text.lower().split() for text in chunks["documents"]])
 
@@ -37,7 +34,6 @@ def search(question):
     best = sorted(range(len(scores)), key=lambda i: scores[i], reverse=True)[:10]
     by_keyword = [chunks["ids"][i] for i in best]
 
-    # a chunk ranked high in either list gets more points
     points = {}
     for ranking in (by_meaning, by_keyword):
         for rank, chunk_id in enumerate(ranking):
